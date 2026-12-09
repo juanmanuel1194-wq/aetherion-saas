@@ -184,9 +184,9 @@
         @media (max-width: 768px) {
             .m-nav {
                 display: flex;
-                flex-wrap: wrap;
+                flex-direction: column;
                 align-items: center;
-                justify-content: space-between;
+                justify-content: center;
                 padding: 10px 14px !important;
                 gap: 8px;
             }
@@ -194,14 +194,16 @@
             .m-brand {
                 font-size: 1rem !important;
                 white-space: nowrap;
+                margin: 0 auto;
             }
 
             .m-navlinks {
                 display: flex !important;
                 align-items: center;
-                flex-wrap: nowrap;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 360px;
                 gap: 10px;
-                margin-left: auto;
             }
 
             .m-navlinks a[href="#funciones"],
@@ -212,13 +214,21 @@
             .m-navlinks a[href*="login"] {
                 display: inline-flex !important;
                 align-items: center;
+                justify-content: center;
+                padding: 8px 14px !important;
                 font-size: 0.85rem !important;
+                font-weight: 600 !important;
+                color: #ffffff !important;
+                background: rgba(255, 255, 255, 0.08) !important;
+                border: 1px solid rgba(34, 211, 238, 0.45) !important;
+                border-radius: 14px !important;
+                box-shadow: 0 4px 16px rgba(6, 182, 212, 0.2);
                 white-space: nowrap;
                 text-decoration: none;
             }
 
             .m-navlinks .m-btn-brand {
-                padding: 8px 12px !important;
+                padding: 8px 14px !important;
                 font-size: 0.85rem !important;
                 white-space: nowrap;
             }

@@ -180,6 +180,50 @@
             transform: translateY(-2px);
             filter: brightness(1.15);
         }
+
+        @media (max-width: 768px) {
+            .m-nav {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                padding: 10px 14px !important;
+                gap: 8px;
+            }
+
+            .m-brand {
+                font-size: 1rem !important;
+                white-space: nowrap;
+            }
+
+            .m-navlinks {
+                display: flex !important;
+                align-items: center;
+                flex-wrap: nowrap;
+                gap: 10px;
+                margin-left: auto;
+            }
+
+            .m-navlinks a[href="#funciones"],
+            .m-navlinks a[href="#precios"] {
+                display: none !important;
+            }
+
+            .m-navlinks a[href*="login"] {
+                display: inline-flex !important;
+                align-items: center;
+                font-size: 0.85rem !important;
+                white-space: nowrap;
+                text-decoration: none;
+            }
+
+            .m-navlinks .m-btn-brand {
+                padding: 8px 12px !important;
+                font-size: 0.85rem !important;
+                white-space: nowrap;
+            }
+        }
+
     </style>
 </head>
 <body class="m-body">
